@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>The Outfit Club — Modern Luxury Boutique</title>
+  <meta name="description" content="The Outfit Club — modern luxury fashion, clothing, bags, jewelry and shoes." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home">
+      <span class="brand-mark">✦</span>
+      <span><b>THE OUTFIT CLUB</b><small>CLASSY BOUTIQUE LOOK</small></span>
+    </a>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#shop">Shop</a>
+      <a href="#collections">Collections</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" aria-label="Search">⌕</button>
+      <button class="menu-btn" aria-label="Menu">☰</button>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-overlay"></div>
+      <div class="hero-content">
+        <p class="eyebrow">THE NEW EDIT · 2026</p>
+        <h1>Style that feels<br><em>effortlessly yours.</em></h1>
+        <p class="hero-copy">Curated fashion, accessories and timeless pieces for the modern woman.</p>
+        <a class="btn btn-dark" href="#shop">Shop the collection <span>→</span></a>
+      </div>
+      <div class="hero-note">PREMIUM · MODERN · FEMININE</div>
+    </section>
+
+    <section class="intro">
+      <p class="eyebrow">WELCOME TO THE OUTFIT CLUB</p>
+      <h2>Everything you need to<br><em>complete the look.</em></h2>
+      <p>From everyday elegance to statement moments — discover a carefully selected world of fashion and accessories.</p>
+    </section>
+
+    <section id="collections" class="collections">
+      <div class="section-head">
+        <div><p class="eyebrow">SHOP BY CATEGORY</p><h2>Curated collections</h2></div>
+        <a href="#shop">View all →</a>
+      </div>
+      <div class="collection-grid">
+        <a class="collection-card tall" href="#shop"><span>01</span><div><h3>Unstitched</h3><p>Elegant fabrics & prints</p></div></a>
+        <a class="collection-card" href="#shop"><span>02</span><div><h3>Stitched</h3><p>Ready-to-wear looks</p></div></a>
+        <a class="collection-card" href="#shop"><span>03</span><div><h3>Bags</h3><p>Everyday to statement</p></div></a>
+        <a class="collection-card" href="#shop"><span>04</span><div><h3>Jewelry</h3><p>Details that shine</p></div></a>
+        <a class="collection-card" href="#shop"><span>05</span><div><h3>Shoes</h3><p>Complete your look</p></div></a>
+      </div>
+    </section>
+
+    <section id="shop" class="shop">
+      <div class="section-head">
+        <div><p class="eyebrow">THE EDIT</p><h2>Featured pieces</h2></div>
+        <div class="currency"><button class="active" data-currency="PKR">PKR</button><button data-currency="CNY">CNY</button></div>
+      </div>
+      <div class="product-grid">
+        <article class="product">
+          <div class="product-img img1"><span class="badge">NEW</span></div>
+          <div class="product-info"><div><h3>Silk Evening Edit</h3><p>Unstitched</p></div><strong data-pkr="5490" data-cny="139">PKR 5,490</strong></div>
+          <button class="order" data-product="Silk Evening Edit">Order on WhatsApp</button>
+        </article>
+        <article class="product">
+          <div class="product-img img2"></div>
+          <div class="product-info"><div><h3>Signature Co-ord</h3><p>Stitched</p></div><strong data-pkr="6990" data-cny="179">PKR 6,990</strong></div>
+          <button class="order" data-product="Signature Co-ord">Order on WhatsApp</button>
+        </article>
+        <article class="product">
+          <div class="product-img img3"></div>
+          <div class="product-info"><div><h3>Classic Mini Bag</h3><p>Bags</p></div><strong data-pkr="3990" data-cny="99">PKR 3,990</strong></div>
+          <button class="order" data-product="Classic Mini Bag">Order on WhatsApp</button>
+        </article>
+        <article class="product">
+          <div class="product-img img4"></div>
+          <div class="product-info"><div><h3>Golden Drop Set</h3><p>Jewelry</p></div><strong data-pkr="2490" data-cny="65">PKR 2,490</strong></div>
+          <button class="order" data-product="Golden Drop Set">Order on WhatsApp</button>
+        </article>
+      </div>
+    </section>
+
+    <section class="statement">
+      <div>
+        <p class="eyebrow">THE OUTFIT CLUB</p>
+        <h2>Less ordinary.<br><em>More you.</em></h2>
+      </div>
+      <p>Our goal is simple: bring beautiful, wearable pieces together so creating a polished look feels easy.</p>
+    </section>
+
+    <section id="about" class="about">
+      <div class="about-photo"></div>
+      <div class="about-copy">
+        <p class="eyebrow">OUR STORY</p>
+        <h2>A boutique built around <em>your style.</em></h2>
+        <p>The Outfit Club is a modern fashion destination for women who love elegance, trend and individuality. Our collections will bring together clothing, bags, jewelry, shoes and more.</p>
+        <a class="text-link" href="#contact">Get in touch →</a>
+      </div>
+    </section>
+
+    <section id="contact" class="contact">
+      <p class="eyebrow">LET'S CONNECT</p>
+      <h2>Ready to find your next favorite?</h2>
+      <p>For orders, availability and product questions, message us directly on WhatsApp.</p>
+      <a class="btn btn-dark" id="mainWhatsApp" href="#">Chat on WhatsApp <span>→</span></a>
+      <div class="socials">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">THE OUTFIT CLUB</div>
+    <p>© 2026 The Outfit Club. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
